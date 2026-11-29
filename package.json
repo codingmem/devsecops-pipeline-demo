@@ -4,7 +4,7 @@
     "description": "DevSecOps pipeline demonstration with intentional vulnerabilities",
     "main": "src/server.js",
     "scripts" : {
-        "start": "node src/srver.js",
+        "start": "node src/server.js",
         "test": "node src/test.js"
     },
     "dependencies": {
